@@ -1,0 +1,81 @@
+
+:root {
+  --font: "Vazirmatn", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+
+  --primary: #1F2756;     /* رنگ ناوبر */
+  --secondary: #8E6CCF;  /* بنفش */
+  --links: #fae3c6e6;    /* کرم لینک ها */
+  --accent: #C4A5E6;
+
+  --brand: #4d0eb3;
+  --brand-2: #ffd98b;   /* زرد service*/
+  --brand-3: #00FFFF;  /* آبی روشن*/
+
+  --dark-bg: #1f1f2b;
+  --light-bg: #D3D3D3;
+  --pink-bg: #f7e3d3;
+
+  --card: #393e46;
+  --text: #ffffff;
+  --text-dark: #1A1A2E;
+  --text-muted: #64647A;
+  --muted: #ececec;
+
+  --danger: #ff6b6b;
+
+  --radius: 16px;
+  --shadow: 0 0 30px rgba(0,0,0,.15);
+  --fast: 180ms cubic-bezier(.2,.8,.2,1);
+
+  --bg-gradient: linear-gradient(180deg, #ffffff 0%, #f9e7d1 100%);
+}
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font);
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--light-bg);
+  overflow-x: hidden !important;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+section {
+  padding: 100px 0;
+}
+
+@media (max-width: 992px) {
+  section {
+    padding: 70px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  section {
+    padding: 50px 0;
+  }
+}

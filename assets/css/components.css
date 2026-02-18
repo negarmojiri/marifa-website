@@ -1,0 +1,182 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .8rem;
+  padding: 1rem 2rem;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background: linear-gradient(135deg, rgba(31, 39, 86, 0.3), rgba(83, 59, 77, 0.2));
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  backdrop-filter: blur(12px);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:hover::before {
+  left:100%;
+}
+
+.btn:hover {
+  transform:translateY(-5px);
+  box-shadow:0 12px 35px rgba(142, 108, 207, 0.4);
+  color: var(--text);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #FAE3C6;
+  border:2px solid rgba(142, 108, 207, 0.6);
+}
+
+.btn.ghost:hover {
+  background: rgba(142, 108, 207, 0.1);
+  border-color: #C4A5E6;
+  color: #ffd98b;
+}
+
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: .8s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+/* Cards */
+.card {
+  background: var(--primary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+/* ================= FLOATING CALL ================= */
+.floating-call-btn {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  z-index: 1000;
+}
+
+.call-now-btn {
+  background: linear-gradient(135deg,#25D366,#128C7E);
+  color: white;
+  padding: 14px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(37,211,102,.4);
+  transition: .3s;
+}
+
+.call-now-btn:hover {
+  transform: translateY(-4px);
+}
+
+
+@media (max-width: 768px) {
+  .floating-call-btn {
+    bottom: 25px;
+    left: 20px;
+    right: 20px;
+  }
+
+  .call-now-btn {
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+
+  .call-now-btn span {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+@media (max-width: 992px) {
+  .call-now-btn {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ================= CONTACT CTA ================= */
+.contact-cta-section {
+  background: var(--primary);
+  padding: 3rem 0;
+}
+
+.contact-cta-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.4fr;
+  gap: 24px;
+}
+
+.contact-cta-text h2 {
+  margin-bottom: 20px;
+  color: var(--secondary);
+  font-weight: bolder;
+}
+
+.contact-cta-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.contact-cta-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 14px;
+}
+
+.contact-cta-text li {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.contact-cta-text i {
+  color: var(--brand-2);
+  margin-left: 4px;
+}
+
+
+.contact-line {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.contact-line i {
+  color: var(--brand-2);
+}
+
+.btn.whatsapp-btn {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white;
+  border: 2px solid #25D366;
+  font-weight: 800;
+}
+
+.btn.whatsapp-btn:hover {
+  background: linear-gradient(135deg, #128C7E, #25D366);
+  color: white;
+  border-color: #128C7E;
+  box-shadow: 0 15px 40px rgba(37, 211, 102, 0.4);
+}
+
+.btn.whatsapp-btn i {
+  color: white;
+  font-size: 1.2rem;
+}
+
